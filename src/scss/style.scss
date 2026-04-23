@@ -1,0 +1,9 @@
+$main-color: blue;
+
+body {
+  background-color: $main-color;
+}
+
+.box {
+  display: flex;
+}

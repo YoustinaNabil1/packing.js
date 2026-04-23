@@ -1,0 +1,33 @@
+{
+  "name": "js.packing",
+  "version": "1.0.0",
+  "description": "",
+  "browserslist": [
+    "ie 10",
+    "last 2 versions"
+  ],
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "browser-sync": "^3.0.4",
+    "gulp": "^5.0.1",
+    "gulp-clean": "^0.4.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.99.0",
+    "webpack": "^5.106.1",
+    "webpack-cli": "^7.0.2"
+  }
+}
